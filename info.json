@@ -1,0 +1,29 @@
+{
+    "prefix": "struq",
+    "name": "Struq Icons",
+    "total": 347,
+    "author": {
+        "name": "Struq",
+        "url": "https://struq.nl/iconen"
+    },
+    "license": {
+        "title": "MIT",
+        "spdx": "MIT"
+    },
+    "samples": [
+        "home",
+        "search",
+        "settings",
+        "play",
+        "blocked",
+        "check"
+    ],
+    "height": 24,
+    "category": "UI 24px",
+    "tags": [
+        "Has Padding",
+        "Uses Stroke",
+        "Contains Animations"
+    ],
+    "palette": false
+}
